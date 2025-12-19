@@ -1,0 +1,8 @@
+{
+  "name": "LOGMAM RJ",
+  "description": "Sistema de gerenciamento de operações para Logmam Transportes Rj.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
